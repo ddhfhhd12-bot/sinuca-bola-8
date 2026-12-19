@@ -1,9 +1,9 @@
 {
-  "versionCode": 25,
-  "versionName": "6.1",
-  "apkUrl": "https://github.com/ddhfhhd12-bot/sinuca-bola-8/releases/download/v6.1/sinuca-bola-8.apk",
-  "notas": "Atualização automática dentro do jogo\nAviso de nova versão ao abrir, sem esperar APK no grupo\nBotão Verificar atualização em Configurações",
-  "obrigatoria": false,
-  "sha256": "34365da39a99895ff36f613ac882525b831a43099386fc590707b5cc70e7e53b",
-  "tamanhoBytes": 6995369
+  "versionCode": 27,
+  "versionName": "6.3",
+  "apkUrl": "https://github.com/ddhfhhd12-bot/sinuca-bola-8/releases/download/V6.3/sinuca-bola-8-v63.apk",
+  "notas": "Versao normal do jogo\nEvento retirado pelo Kevin antes de abrir para o grupo\nConta, moedas e itens protegidos",
+  "obrigatoria": true,
+  "sha256": "f6784c66eb8d3e7ff588273bfcc2a1ea30a6f4072c8d2f3ea52f230e5680295d",
+  "tamanhoBytes": 7261688
 }
