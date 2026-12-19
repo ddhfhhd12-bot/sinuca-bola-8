@@ -1,0 +1,9 @@
+{
+  "versionCode": 25,
+  "versionName": "6.1",
+  "apkUrl": "https://github.com/ddhfhhd12-bot/sinuca-bola-8/releases/download/v6.1/sinuca-bola-8.apk",
+  "notas": "Atualização automática dentro do jogo\nAviso de nova versão ao abrir, sem esperar APK no grupo\nBotão Verificar atualização em Configurações",
+  "obrigatoria": false,
+  "sha256": "34365da39a99895ff36f613ac882525b831a43099386fc590707b5cc70e7e53b",
+  "tamanhoBytes": 6995369
+}
